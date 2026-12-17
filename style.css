@@ -1,0 +1,104 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+}
+
+.main-container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+/* Login Page */
+
+.login-container {
+    background-color: white;
+    width: 500px;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.login-container h2 {
+    color: #373636;
+    font-size: 28px;
+}
+
+.subtitle {
+    color: #333;
+}
+
+.form-label {
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.form-control {
+    height: 51px;
+    border-radius: 10px;
+    font-size: 16px;
+    padding: 12px 15px;
+}
+
+.form-control:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 5px rgba(102, 126, 234, 0.3);
+}
+
+.login-btn {
+    height: 52px;
+    margin-top: 12px;
+    background-color: #667eea;
+    color: white;
+    font-size: 18px;
+    border-radius: 9px;
+}
+
+.login-btn:hover {
+    background-color: #5368d8;
+    color: white;
+}
+
+/* Register Page */
+
+.register-link {
+    color: #5368d8;
+    text-decoration: none;
+}
+
+.register-link:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 550px) {
+    .login-container {
+        width: 90%;
+        padding: 25px;
+    }
+}
+
+.register-container {
+    width: 100%;
+    max-width: 420px;
+    padding: 30px 35px;
+}
+
+.reg .form-label {
+    color: #333;
+    margin-bottom: 6px;
+}
+
+.reg .form-control {
+    height: 40px;
+    border-radius: 10px;
+    font-size: 16px;
+    padding: 9px 14px;
+}
